@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Parent: Multi-module backend -->
+    <parent>
+        <groupId>com.schedulr</groupId>
+        <artifactId>backend-post-scheduler</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>publisher-service</artifactId>
+    <packaging>jar</packaging>
+
+    <name>Publisher Service</name>
+    <description>Handles publishing to Instagram, LinkedIn, Facebook, and X</description>
+
+    <dependencies>
+
+        <!-- REST Controller + JSON Support -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <!-- Shared project library -->
+        <dependency>
+            <groupId>com.schedulr</groupId>
+            <artifactId>common-library</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+
+        <!-- (Optional) WebClient for posting to X/IG/FB/LinkedIn APIs -->
+        <!--
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-webflux</artifactId>
+        </dependency>
+        -->
+
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
