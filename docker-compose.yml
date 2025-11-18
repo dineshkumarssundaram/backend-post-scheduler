@@ -7,10 +7,9 @@ services:
     image: mysql:8.0
     container_name: schedulr-mysql
     environment:
-      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_ROOT_PASSWORD: 2023
       MYSQL_DATABASE: schedulr
-      MYSQL_USER: schedulr
-      MYSQL_PASSWORD: password
+      # removed MYSQL_USER / MYSQL_PASSWORD since you're using root
     ports:
       - "3306:3306"
     volumes:
