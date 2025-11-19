@@ -33,6 +33,13 @@
             <version>1.0.0</version>
         </dependency>
 
+        <!-- TEST DEPENDENCY (fixes JUnit errors) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
         <!-- (Optional) WebClient for posting to X/IG/FB/LinkedIn APIs -->
         <!--
         <dependency>
